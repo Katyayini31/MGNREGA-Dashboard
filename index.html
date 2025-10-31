@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Voice, Our Rights - MGNREGA Dashboard</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/apexcharts"></script>
+</head>
+
+<body>
+  <header>
+    <h1 id="title">Mahatma Gandhi National Rural Employment Guarantee Act</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <select onchange="toggleLanguage(this.value)">
+        <option value="en">English</option>
+        <option value="hi">हिन्दी</option>
+      </select>
+    </nav>
+  </header>
+
+  <main>
+    <section id="language-select">
+      <h2 id="langQuestion">Select Language / भाषा चुनें</h2>
+      <button onclick="toggleLanguage('en')">English</button>
+      <button onclick="toggleLanguage('hi')">हिन्दी</button>
+    </section>
+
+    <section id="main-content">
+      <p id="subtitle">Detecting your district...</p>
+      <button id="speakButton" title="Hear summary 🔊">🔊 Hear Summary</button>
+      <div id="chart"></div>
+      <p id="status"></p>
+      <p id="data-story"></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 MGNREGA Data Awareness Project</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,14 @@
+{
+  "Varanasi": {
+    "employed": 82000,
+    "pending": 12000,
+    "works": 1500,
+    "wages": 7500000
+  },
+  "Mirzapur": {
+    "employed": 60000,
+    "pending": 9000,
+    "works": 1100,
+    "wages": 5300000
+  }
+}
